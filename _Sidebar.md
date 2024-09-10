@@ -1,7 +1,6 @@
-## API Documentation
+## API
 
-### Categories
-
+- [Overview](./Overview)
 - [Product to License Manager](./Product-to-License-Manager)
 - [Authentication](./Authentication)
 - [2FA](./2FA)
