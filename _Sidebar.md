@@ -1,9 +1,25 @@
-# API Documentation
+## API Documentation
 
-## Categories
+### Categories
 
-- [Category 1: Authentication APIs](./Authentication-APIs)
-- [Category 2: Profile Management APIs](./Profile-Management-APIs)
-- [Category 3: Product APIs](./Product-APIs)
-- [Category 4: License Management APIs](./License-Management-APIs)
-- [Category 5: Installation APIs](./Installation-APIs)
+- [Product to License Manager](./Product-to-License-Manager)
+- [Authentication](./Authentication)
+- [2FA](./2FA)
+- [Dashboard](./Dashboard)
+- [Product](./Product)
+- [Version](./Version)
+- [Client](./Client)
+- [License](./License)
+- [Installation](./Installation)
+- [Callbacks](./Callbacks)
+- [Reports](./Reports)
+- [Server Notifications](./Server-Notifications)
+- [General Settings](./General-Settings)
+- [Cleanup Settings](./Cleanup-Settings)
+- [API Keys](./API-Keys)
+- [Banned IP](./Banned-IP)
+- [Whitelist IP](./Whitelist-IP)
+- [Configuration Generator](./Configuration-Generator)
+- [Exception Logs](./Exception-Logs)
+- [Search](./Search)
+- [Set Directory Path](./Set-Directory-Path)
